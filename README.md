@@ -109,9 +109,8 @@ O resultado é um app leve, educativo e que reflete boas práticas de front-end 
 
 ---
 
-## 🔧 O que melhoraria com mais tempo
+## 🔧 Implementações Futuras
 
-Se eu tivesse mais tempo, adicionaria:
 - 🌍 Suporte a **modo noturno automático** conforme o horário local  
 - 📱 **PWA (Progressive Web App)** para funcionar offline  
 - 📡 **Detecção automática de localização** via geolocalização do navegador  
